@@ -1,0 +1,25 @@
+.main-block {
+  width: 700px;
+  height: 200px;
+  border: 2px black solid;
+}
+.main-block-title {
+  display: flex;
+  border-bottom: 2px black solid;
+}
+.main-block-title-childTitlt {
+  display: flex;
+  justify-content: center;
+  border-right: 2px black solid;
+  height: 30px;
+  width: 350px;
+  padding: 10px 0;
+}
+.main-block-title-childTitlt h3 {
+  font-size: 17px;
+}
+.main-block-title-childTitlt h4 {
+  font-size: 16px;
+}
+
+/*# sourceMappingURL=index.css.map */

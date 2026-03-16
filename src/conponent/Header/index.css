@@ -1,0 +1,17 @@
+#header .header {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+}
+#header .header-main {
+  margin: 20px 0;
+  width: 600px;
+  display: flex;
+  justify-content: space-between;
+}
+#header .header-main-chmain-button {
+  width: 100px;
+  height: 40px;
+}
+
+/*# sourceMappingURL=index.css.map */

@@ -1,0 +1,16 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 1140px;
+  height: auto;
+}
+
+/*# sourceMappingURL=App.css.map */

@@ -1,0 +1,20 @@
+#header {
+  .header {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    &-main {
+      margin: 20px 0;
+      width: 600px;
+      display: flex;
+      justify-content: space-between;
+      &-chmain {
+        &-button {
+          width: 100px;
+          height: 40px;
+
+        }
+      }
+    }
+  }
+}
